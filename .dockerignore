@@ -1,0 +1,8 @@
+.git
+.gitignore
+*.md
+!public/**/*.md
+default.conf.brut
+verify_site.py
+.DS_Store
+Thumbs.db

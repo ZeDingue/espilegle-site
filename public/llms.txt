@@ -1,0 +1,13 @@
+# Espilègle
+
+Espilègle is an indie open-world science-fiction game developed by YazDou for Windows. The player is a living black hole that destroys everything it touches.
+
+## Gameplay and world
+The game combines exploration, platforming, resource collection and progression. The world includes cities, natural areas, ruins, portals, mazes and contaminated areas with zombies created by radiation.
+
+## Story
+Espilègle is ruled by the Holos. A conflict with the Infinitrax leads to the creation of a living black hole. The player can determine the fate of the Holos.
+
+## Official links
+- Game page: https://yazdou.itch.io/haunted-sacred-update
+- Download: https://yazdou.itch.io/haunted-sacred-update/purchase
