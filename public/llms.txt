@@ -1,13 +1,31 @@
 # Espilègle
 
-Espilègle is an indie open-world science-fiction game developed by YazDou for Windows. The player is a living black hole that destroys everything it touches.
+> Espilègle is an indie open-world science-fiction game for Windows, developed by YazDou. The player is a living black hole that absorbs and destroys everything it touches.
+
+Espilègle is distributed on itch.io at a price set by the player. The website is available in French (default) and English. It uses no cookies and no third-party resources.
 
 ## Gameplay and world
-The game combines exploration, platforming, resource collection and progression. The world includes cities, natural areas, ruins, portals, mazes and contaminated areas with zombies created by radiation.
+
+The game combines exploration, platforming, resource collection and progression. The world includes cities, natural areas, ruins, portals, mazes, and contaminated areas populated by zombies created by radiation. Absorbing objects, resources and creatures makes the black hole more powerful.
 
 ## Story
+
 Espilègle is ruled by the Holos. A conflict with the Infinitrax leads to the creation of a living black hole. The player can determine the fate of the Holos.
 
-## Official links
-- Game page: https://yazdou.itch.io/haunted-sacred-update
-- Download: https://yazdou.itch.io/haunted-sacred-update/purchase
+## Pages
+
+- [Home page (French)](https://espilegle.fr/): presentation of the game, gameplay, screenshots and update log.
+- [Home page (English)](https://espilegle.fr/en/): the same content in English.
+- [Privacy (French)](https://espilegle.fr/confidentialite.html): what the site measures and what it does not collect.
+- [Privacy (English)](https://espilegle.fr/en/privacy.html): English version of the privacy page.
+
+## Download
+
+- [Game page on itch.io](https://yazdou.itch.io/haunted-sacred-update): official page, devlogs and release history.
+- [Download](https://yazdou.itch.io/haunted-sacred-update/purchase): Windows build, latest release is the Haunted & Sacred Update.
+
+## Optional
+
+- [Developer log: Haunted & Sacred Update](https://yazdou.itch.io/haunted-sacred-update/devlog/1310031/haunted-sacred-update): January 2026 release notes.
+- [Developer log: Inhabit & Map Update](https://yazdou.itch.io/haunted-sacred-update/devlog/1039540/inhabit-map-update): September 2025 release notes.
+- [Developer log: Ardente & Furniture Update](https://yazdou.itch.io/haunted-sacred-update/devlog/864944/ardente-furniture-update): January 2025 release notes.
