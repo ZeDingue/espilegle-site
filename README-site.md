@@ -3,7 +3,7 @@
 Site statique bilingue (FR/EN) du jeu **Espilègle**, développé par YazDou.
 Aucun cookie, aucun traceur, aucune ressource chargée depuis un domaine tiers.
 
-Page du jeu : https://yazdou.itch.io/haunted-sacred-update
+Page du jeu : https://yazdou.itch.io/documentation-update
 
 ## Contenu du dossier
 
