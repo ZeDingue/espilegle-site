@@ -22,7 +22,7 @@ Espilègle is ruled by the Holos. A conflict with the Infinitrax leads to the cr
 ## Download
 
 - [Game page on itch.io](https://yazdou.itch.io/documentation-update): official page, devlogs and release history.
-- [Download](https://yazdou.itch.io/documentation-update/purchase): Windows build, latest release is the Documentation Update (update #12).
+- [Download](https://yazdou.itch.io/documentation-update/purchase): Windows build, latest release is the Documentation Update (update #12). Next update in development: Haunted World & Documentation Update Part 2.
 
 ## Optional
 
